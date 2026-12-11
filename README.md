@@ -1,0 +1,2 @@
+[![make.fun](https://make.fun/badge/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6.svg)](https://make.fun) [![rank](https://make.fun/badge/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6/novananda-alif/makefun-shortest-path/rank.svg)](https://make.fun) [![reward](https://make.fun/badge/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6/novananda-alif/makefun-shortest-path/reward.svg)](https://make.fun)
+# shortest-path
